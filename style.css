@@ -19,10 +19,6 @@ p { margin: 0 0 22px; }
 .quotation blockquote p { margin: 0; }
 .page-links { display: flex; justify-content: space-between; gap: 28px; margin-top: 42px; padding-top: 20px; border-top: 1px solid #ccc; }
 .page-links .next { margin-left: auto; }
-.bibliography { list-style: none; padding-left: 0; }
-.bibliography li { margin-bottom: 30px; }
-.bibliography p { margin-bottom: 10px; }
-.bibliography .citation { padding-left: 28px; text-indent: -28px; }
 .skip-link { position: absolute; left: 20px; top: -100px; background: white; padding: 8px; }
 .skip-link:focus { top: 10px; }
 @media (max-width: 600px) {
@@ -42,3 +38,24 @@ p { margin: 0 0 22px; }
 @media (max-width: 600px) {
   .image-pair { grid-template-columns: 1fr; gap: 0; }
 }
+
+.flow-diagram, .media { margin: 28px 0; }
+.flow-diagram { color: #172a32; }
+.flow-diagram ol { margin: 0 0 12px; padding: 0; list-style: none; }
+.flow-diagram li { position: relative; border: 1px solid #b1bfc4; padding: 10px 14px; background: #f3f6f7; }
+.flow-diagram li + li { margin-top: 20px; }
+.flow-diagram li:not(:last-child)::after {
+  position: absolute;
+  top: 100%;
+  left: 22px;
+  color: #405b67;
+  content: "↓" / "";
+  font-size: 17px;
+  line-height: 20px;
+}
+.flow-diagram figcaption, .media figcaption { font-size: .85rem; line-height: 1.5; }
+.media video { display: block; width: min(100%, 560px); height: auto; margin-bottom: 8px; background: #171717; }
+.document { margin-bottom: 28px; }
+.document h2 { margin: 0 0 6px; }
+.document p { margin: 0; }
+.document:has(noscript a) [data-pdf-status] { display: none; }
