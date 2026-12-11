@@ -59,6 +59,14 @@ p { margin: 0 0 22px; }
 .document h2 { margin: 0 0 6px; }
 .document p { margin: 0; }
 .document:has(noscript a) [data-pdf-status] { display: none; }
+.pdf-viewer {
+  display: block;
+  width: 100%;
+  height: clamp(360px, 72vh, 720px);
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+}
+.pdf-viewer:focus-visible { outline: 2px solid #171717; outline-offset: 3px; }
 
 .title-page { background: #f1f5f3; color: #202929; }
 .title-page header { border-color: #cbd5cf; }
