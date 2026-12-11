@@ -93,8 +93,7 @@ p { margin: 0 0 22px; }
   line-height: 1.13;
   text-wrap: balance;
 }
-.title-byline { margin-bottom: 2px; font-size: 1.05rem; font-weight: 700; }
-.title-category { margin-bottom: 22px; font-size: .95rem; }
+.title-byline { margin-bottom: 22px; font-size: 1.05rem; font-weight: 700; }
 .title-details {
   max-width: 390px;
   margin: 0 0 27px;
