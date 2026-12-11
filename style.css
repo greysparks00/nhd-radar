@@ -57,8 +57,6 @@ p { margin: 0 0 22px; }
 .media video { display: block; width: min(100%, 560px); height: auto; margin-bottom: 8px; background: #171717; }
 .document { margin-bottom: 28px; }
 .document h2 { margin: 0 0 6px; }
-.document p { margin: 0; }
-.document:has(noscript a) [data-pdf-status] { display: none; }
 .pdf-viewer {
   display: block;
   width: 100%;

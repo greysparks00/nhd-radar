@@ -15,37 +15,17 @@
       <h1>Written Work</h1>
       <section id="process-paper" class="document">
         <h2>Process Paper</h2>
-        <p data-pdf-status>PDF pending upload.</p>
-        <a href="assets/documents/process-paper.pdf" hidden>Open process paper (PDF)</a>
-        <noscript><a href="assets/documents/process-paper.pdf">Open process paper (PDF)</a></noscript>
+        <iframe class="pdf-viewer" src="assets/documents/process-paper.pdf#view=FitH&amp;navpanes=0" title="Process paper PDF"></iframe>
+        <a href="assets/documents/process-paper.pdf">Open process paper separately</a>
       </section>
       <section id="bibliography" class="document">
         <h2>Annotated Bibliography</h2>
-        <p data-pdf-status>PDF pending upload.</p>
-        <a href="assets/documents/annotated-bibliography.pdf" hidden>Open annotated bibliography (PDF)</a>
-        <noscript><a href="assets/documents/annotated-bibliography.pdf">Open annotated bibliography (PDF)</a></noscript>
+        <iframe class="pdf-viewer" src="assets/documents/annotated-bibliography.pdf#view=FitH&amp;navpanes=0" title="Annotated bibliography PDF"></iframe>
+        <a href="assets/documents/annotated-bibliography.pdf">Open annotated bibliography separately</a>
       </section>
 
       <nav class="page-links" aria-label="Page navigation"><a href="long-term-impact.html" rel="prev">Previous: Long-Term Impact</a></nav>
     </main>
   </div>
-  <script>
-    async function showAvailablePdf(section) {
-      const link = section.querySelector("a");
-      const status = section.querySelector("[data-pdf-status]");
-      try {
-        const response = await fetch(link.href, { method: "HEAD", cache: "no-cache" });
-        const isPdf = response.headers.get("content-type")?.startsWith("application/pdf");
-        if (response.ok && isPdf) {
-          status.hidden = true;
-          link.hidden = false;
-        }
-      } catch {
-        status.textContent = "PDF availability could not be checked.";
-      }
-    }
-
-    document.querySelectorAll(".document").forEach(showAvailablePdf);
-  </script>
 </body>
 </html>
